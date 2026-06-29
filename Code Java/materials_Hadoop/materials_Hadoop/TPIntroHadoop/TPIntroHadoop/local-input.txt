@@ -1,0 +1,3 @@
+Bonjour Hadoop bonjour monde.
+Monde Hadoop, monde test.
+Bonjour test.

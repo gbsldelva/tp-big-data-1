@@ -1,0 +1,9 @@
+{
+  "java.project.sourcePaths": [
+    "Code Java/materials_Hadoop/materials_Hadoop/TPIntroHadoop/TPIntroHadoop/src"
+  ],
+  "java.project.outputPath": "Code Java/materials_Hadoop/materials_Hadoop/TPIntroHadoop/TPIntroHadoop/bin",
+  "java.project.referencedLibraries": [
+    "Code Java/materials_Hadoop/materials_Hadoop/TPIntroHadoop/TPIntroHadoop/lib/**/*.jar"
+  ]
+}
