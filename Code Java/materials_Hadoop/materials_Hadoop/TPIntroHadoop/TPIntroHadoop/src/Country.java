@@ -341,6 +341,6 @@ public enum Country {
 		Country lille = Country.getCountryAt(50.637222, 3.063333);
 		System.out.println("Lille:"+lille.toInt()+","+lille);
 		Country compiegne = Country.getCountryAt(49.4149, 2.823056);
-		System.out.println("Compiègne:"+compiegne.toInt()+","+compiegne);
+		System.out.println("Compiegne:"+compiegne.toInt()+","+compiegne);
 	}
 }
